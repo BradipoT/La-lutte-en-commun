@@ -32,7 +32,7 @@ window.GAME_DATA = {
         'Nous instaurerons une agriculture relocalisée, diversifiée et écologique et créerons 500 000 emplois agricoles.'
       ],
       special: { type: 'antiReflexe', nom: '🧮 Calculs de maths', desc: 'L’adversaire ne peut plus couper la parole pendant 12 s.' } },
-    { id: 'melenchon', nom: 'Jean-Luc Mélenchon', couleur: '#e67e22',
+    { id: 'melenchon', nom: 'Jean-Luc Mélenchon', dessin: 'assets/personnages/melenchon/IMG_20261130_084901.jpg', couleur: '#e67e22',
       stats: { degats: 19, cadenceTir: 500, vitesse: 230, saut: 740, cooldownSpe: 6000, pv: 210 , portee: 480},
       arguments: [
         'Nous garantirons aux agricultrices et agriculteurs le droit à une retraite digne.',
@@ -108,7 +108,7 @@ window.GAME_DATA = {
       arguments: [ { t: 'Mais où trouve-t-il toute cette énergie ?', r: 'J’aurais bien une réponse mais ce serait vulgaire.' },
         { t: 'L’Europe nous vole notre souveraineté !', r: 'Sans l’Europe, on l’aurait retrouvée… où déjà ?' },
         { t: 'Il faut arrêter les éoliennes !', r: 'Oui, le nucléaire… ah non, aussi ?' } ] },
-    { id: 'lepen', nom: 'Marine Le Pen', pv: 330, degats: 14, couleur: '#922b21', vitesse: 240, cadence: 1700, reflexe: 0.40, echelle: 1.25, bossFinal: true,
+    { id: 'lepen', nom: 'Marine Le Pen', dessin: 'assets/personnages/lepen/IMG_20261130_084927.jpg', pv: 330, degats: 14, couleur: '#922b21', vitesse: 240, cadence: 1700, reflexe: 0.40, echelle: 1.25, bossFinal: true,
       portee: 760,
       charge: true,
       bracelet: { delai: 9000, portee: 360, vitesse: 650, etourdissement: 4000, confusion: 5000, degats: 8 },

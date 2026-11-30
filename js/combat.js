@@ -70,6 +70,12 @@ function afficherVersus() {
     reprendreMusique();
   }
   etat = 'versus';
+  const imgH = element('vs-dessin-heros');
+  const imgB = element('vs-dessin-boss');
+  const dH = data.heroes[herosChoisi].dessin;
+  const dB = data.boss[indexBoss].dessin;
+  if (dH) { imgH.src = dH; imgH.classList.remove('cache'); } else imgH.classList.add('cache');
+  if (dB) { imgB.src = dB; imgB.classList.remove('cache'); } else imgB.classList.add('cache');
   element('vs-texte').textContent = data.heroes[herosChoisi].nom + ' affronte ' + data.boss[indexBoss].nom;
   const av = element('vs-avertissement');
   av.textContent = data.boss[indexBoss].avertissement || '';
