@@ -43,7 +43,7 @@ window.GAME_DATA = {
   ],
 
   boss: [
-    { id: 'glucksmann', nom: 'Raphaël Glucksmann', echelle: 1.08, pv: 120, degats: 7, couleur: '#7f8c8d', vitesse: 130, cadence: 2800, reflexe: 0.08,
+    { id: 'glucksmann', nom: 'Raphaël Glucksmann', dessin: 'assets/personnages/glucksmann/IMG_20261130_084934.jpg', echelle: 1.08, pv: 120, degats: 7, couleur: '#7f8c8d', vitesse: 130, cadence: 2800, reflexe: 0.08,
       portee: 560,
       arguments: [ { t: 'On ne peut pas parler de génocide.', r: 'Ça n’est pas l’avis des experts du domaine.' },
         { t: 'La LFI est méchante avec moi.', r: 'On vous ignore. Désolé que ça vous blesse.' } ] },
@@ -71,7 +71,7 @@ window.GAME_DATA = {
       arguments: [ { t: 'Il y a trop d’assistés en France !', r: 'Un stéréotype ? Dommage, la réalité fait déjà le travail gratuitement.' },
         { t: 'On ne peut plus rien dire !', r: 'Si, si : vous le faites très bien, justement.' },
         { t: 'La France va mal à cause des immigrés !', r: 'Ah bon ? Et pas à cause de l’évasion fiscale ?' } ] },
-    { id: 'philippe', nom: 'Édouard Philippe', pv: 225, degats: 13, couleur: '#2e86c1', vitesse: 175, cadence: 1900, reflexe: 0.25,
+    { id: 'philippe', nom: 'Édouard Philippe', dessin: 'assets/personnages/philippe/IMG_20261130_084943.jpg', pv: 225, degats: 13, couleur: '#2e86c1', vitesse: 175, cadence: 1900, reflexe: 0.25,
       portee: 640,
       charge: true,
       arguments: [ { t: 'Il faut réformer le pays en profondeur !', r: 'Tellement injuste qu’elle a surtout… majoritairement des opposants.' },
